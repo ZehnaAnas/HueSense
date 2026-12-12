@@ -4,7 +4,7 @@ from util import get_limits
 
 cap = cv2.VideoCapture(1)
 
-black = [0,255,255] #yellow in rgb cs
+Yellow = [0,255,255] #yellow in rgb cs
 while True:
     ret, frame = cap.read()
 
